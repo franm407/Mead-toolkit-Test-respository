@@ -1,3 +1,4 @@
+<html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,9 +6,21 @@
   <title>About Mead Franz</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- Inline CSS -->
-  <style>
-    /* Page background */
+</head>
+<body>
+  <h1>About Mead Franz</h1>
+
+  <p>Hello, I am Mead Franz. I am an eighteen-year-old from Milford, Connecticut. I am a graduate of Hopkins School in New Haven, Connecticut, and am currently studying at The New School. I have experience filming and editing video projects, painting, and cooking.</p>
+<ul>
+  <h1>My hobbies consist of:</h1>
+  <li>Skateboarding</li>
+ <li>Making artwork</li> 
+  <li>Filming skateboarding videos</li>
+  <li>Photography</li>
+</ul>
+  <img src="https://i.imgur.com/2y3HhQp.jpeg" alt="Photo of Mead Franz">
+</ul>
+ <style>
     body {
       background-color: #f8f3e6; /* light cream */
       color: rgb(15, 23, 1);
@@ -15,24 +28,18 @@
       font-family: Arial, sans-serif;
       line-height: 1.6;
       margin: 0;
-      padding: 20px;
+  
     }
-
-    /* Heading styling */
     h1 {
       font-size: 40px;
       font-weight: 600;
       margin-bottom: 20px;
       color: rgb(20, 30, 10);
     }
-
-    /* Paragraph styling */
     p {
       font-size: 22px;
       margin-bottom: 15px;
     }
-
-    /* Image styling */
     img {
       max-width: 100%;
       height: auto;
@@ -40,8 +47,6 @@
       margin: 20px 0;
       border-radius: 10px;
     }
-
-    /* Footer styling */
     footer {
       margin-top: 30px;
       font-style: italic;
@@ -49,17 +54,6 @@
       color: rgb(40, 50, 30);
     }
   </style>
-</head>
-
-<body>
-  <h1>About Mead Franz</h1>
-
-  <p>Hello, I am Mead Franz. I am an eighteen-year-old from Milford, Connecticut. I am a graduate of Hopkins School in New Haven, Connecticut, and am currently studying at The New School. I have experience filming and editing video projects, painting, and cooking.</p>
-
-  <p>My hobbies are skateboarding, making artwork, creating skateboarding videos, and photography.</p>
-
-  <img src="https://i.imgur.com/2y3HhQp.jpeg" alt="Photo of Mead Franz">
-
   <footer>
     Contact Info: <a href="mailto:franm407@newschool.edu">franm407@newschool.edu</a>,
     203-615-1706
